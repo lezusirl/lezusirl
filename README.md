@@ -10,7 +10,7 @@
 <details>
 <summary>${\color{#BCBCAB}\text{important}}$</summary>
 
-${\color{#CBCBBE}\text{we are a Lezus fictionkin and although in canon he is an adult,}}$ ${\color{#BCBCAB}\text{the memories/experiences we have were us being a child,}}$ ${\color{#A2A28B}\text{even if his childhood was}}$ ${\color{#94947E}\text{never shown or described in canon.}}$ ${\color{#80806B}\text{don't be weird with us please!}}$ ${\color{#70705D}\text{if you feel like you have the urge to harass us save your time and block us, thank you}}$
+${\color{#CBCBBE}\text{we are a Lezus fictionkin and although in canon he is an adult,}}$ ${\color{#BCBCAB}\text{the memories/experiences we have were us being a child,}}$ ${\color{#A2A28B}\text{even if his childhood was}}$ ${\color{#94947E}\text{never shown or described AS MUCH in canon.}}$ ${\color{#80806B}\text{don't be weird with us please!}}$ ${\color{#70705D}\text{if you feel like you have the urge to harass us save your time and block us, thank you}}$
 </details>
 </div>
 
