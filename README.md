@@ -15,7 +15,7 @@ ${\color{#CBCBBE}\text{we are a Lezus fictionkin and although in canon he is an 
 </div>
 
 <p align="center">
-<img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/lezus%20icon.webp"width="400"/>
+<img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/lezus%20icon.webp"width="380"/>
 </p>
 <p align="center">
 <sub>
@@ -30,7 +30,7 @@ ${\color{#7F838C}\text{lezus kins dni . do not copy nor take inspo strictly}}$
 <p align="center">
   <a href="https://kittydummy.atabook.org/">
     <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ata%20lezu.webp" width="120"/>
-  </a>⠀⠀⠀⠀
+  </a>⠀⠀⠀
 <a href="https://evawuffz.straw.page/">
     <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ITS%20IMPORTANT%20LMA.webp" width="120"/>
   </a>ㅤㅤ⠀
