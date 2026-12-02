@@ -17,7 +17,7 @@ ${\color{#9E9E8A}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktk
 <details>
 <summary>${\color{#BCBCAB}\text{important}}$</summary>
 
-${\color{#CBCBBE}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's⠀an⠀adult,}}$ ${\color{#BCBCAB}\text{the⠀memories/experiences⠀we⠀have⠀were⠀us⠀being⠀a⠀child,}}$ ${\color{#A2A28B}\text{don't⠀be⠀weird⠀with⠀us⠀please!⠀(pls⠀dont⠀project⠀ships⠀like⠀mallorina⠀x⠀lezus⠀onto⠀us⠀either)}}$ <br> ${\color{#70705D}\text{(if⠀you⠀feel⠀like⠀you⠀have⠀to⠀harass⠀us⠀or⠀whatever,⠀save⠀your⠀time⠀and⠀block⠀us⠀instead⠀loser)}}$
+${\color{#CBCBBE}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's⠀an⠀adult,}}$ ${\color{#BCBCAB}\text{the⠀memories/experiences⠀we⠀have⠀were⠀us⠀being⠀a⠀child,}}$ ${\color{#A2A28B}\text{don't⠀be⠀weird⠀with⠀us⠀please!⠀(pls⠀dont⠀project⠀ships⠀like⠀mallorina⠀x⠀lezus⠀onto⠀us⠀either)}}$ <br> ${\color{#70705D}\text{if⠀you⠀feel⠀like⠀you⠀have⠀to⠀harass⠀us⠀or⠀whatever,⠀save⠀your⠀time⠀and⠀block⠀us⠀instead⠀loser}}$
 </details>
 </div>
 
@@ -51,7 +51,7 @@ ${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E
 </p>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/09a71582a04987050911281311f88491/00677af4dbdde395-90/s1280x1920/dc27708563788561b23c9f89e77648eb17bf6e09.gifv"width=300/>
+  <img src="https://github.com/lezusirl/lezusirl/blob/54b51a9d08640c28c86c9deede31e953ba1d6482/banner.png"width=320/>
     </p>
     
  <p align="center">
