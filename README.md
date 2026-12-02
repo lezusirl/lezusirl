@@ -17,7 +17,7 @@ ${\color{#9E9E8A}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktk
 <details>
 <summary>${\color{#BCBCAB}\text{important}}$</summary>
 
-${\color{#CBCBBE}\text{we are a Lezus fictionkin and although in canon he is an adult,}}$ ${\color{#BCBCAB}\text{the memories/experiences we have were us being a child,}}$ ${\color{#A2A28B}\text{don't be weird with us please!}}$ ${\color{#70705D}\text{if you feel like you have the urge to harass us save your time and block us, thank you}}$
+${\color{#CBCBBE}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's⠀an⠀adult,}}$ ${\color{#BCBCAB}\text{the⠀memories/experiences⠀we⠀have⠀were⠀us⠀being⠀a⠀child,}}$ ${\color{#A2A28B}\text{don't⠀be⠀weird⠀with⠀us⠀please!⠀(pls⠀dont⠀project⠀ships⠀like⠀mallorina⠀x⠀lezus⠀onto⠀us⠀either)}}$ <br> ${\color{#70705D}\text{(if⠀you⠀feel⠀like⠀you⠀have⠀to⠀harass⠀us⠀or⠀whatever,⠀save⠀your⠀time⠀and⠀block⠀us⠀instead⠀loser)}}$
 </details>
 </div>
 
@@ -39,12 +39,12 @@ ${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E
 </p>
 
 <p align="center">
-  <a href="https://kittydummy.atabook.org/">
-    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ata%20lezu.webp" width="149"/>
-  </a>⠀⠀ 
-<a href="https://evawuffz.straw.page/">
+  <a href="https://evawuffz.straw.page/">
     <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ITS%20IMPORTANT%20LMA.webp" width="149"/>
-  </a>ㅤㅤ⠀
+  </a>⠀⠀ 
+<a href="https://kittydummy.atabook.org/">
+    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ata%20lezu.webp" width="149"/>
+  </a>ㅤㅤ
   <a href="https://rentry.co/evawuffz">
     <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/rentryco.webp" width="140"/>
   </a>
@@ -55,5 +55,5 @@ ${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E
     </p>
     
  <p align="center">
-<img src="https://pbs.twimg.com/media/G-Th4qgbAAAQv9r?format=jpg&name=medium"width=300> <br> Lezus lesbian theory CONFIRMED
+<img src="https://pbs.twimg.com/media/G-Th4qgbAAAQv9r?format=jpg&name=medium"width=300> <br> Lezus⠀lesbian⠀theory⠀CONFIRMED⠀(wip)
 </p>
