@@ -35,7 +35,7 @@ ${\color{#BCBCAB}\text{ic:⠀starx﹏nose⠀on⠀twt⠀(♡ˊ͈ ꒳ ˋ͈)}}$
 </p>
 
 <p align="center">
-${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E9E8A}\text{lezus⠀kins⠀dni⠀strictly}}$
+${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E9E8A}\text{dnc⠀no⠀inspo⠀strictly}}$
 </p>
 
 <p align="center">
