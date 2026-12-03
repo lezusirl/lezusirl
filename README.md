@@ -40,13 +40,13 @@ ${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E
 
 <p align="center">
   <a href="https://evawuffz.straw.page/">
-    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ITS%20IMPORTANT%20LMA.webp" width="149"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ITS%20IMPORTANT%20LMA.webp" width="109"/>
   </a>⠀⠀ 
 <a href="https://kittydummy.atabook.org/">
-    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ata%20lezu.webp" width="149"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/ata%20lezu.webp" width="109"/>
   </a>ㅤㅤ
   <a href="https://rentry.co/evawuffz">
-    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/rentryco.webp" width="140"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/68c87b9657296b2f9a59e96705d72311f88ac968/rentryco.webp" width="100"/>
   </a>
 </p>
 
