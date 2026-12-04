@@ -22,7 +22,7 @@ ${\color{#EBEBEB}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's
 </p>
 <p align="center">
 <sub>
-${\color{#FFFFFF}\text{ic:⠀starx﹏nose⠀on⠀twt⠀(♡ˊ͈ ꒳ ˋ͈)}}$
+${\color{#FFFFFF}\text{ic:⠀our⠀rblx⠀avatar⠀(♡ˊ͈ ꒳ ˋ͈)}}$
 </sub>
 </p>
 
