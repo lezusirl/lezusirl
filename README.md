@@ -9,10 +9,6 @@ ${\color{#9E9E8A}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktk
 ⠀⠀⠀
 </p>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Comic+Sans+MS&size=26&height=38&pause=40&color=BCBCAB&center=true&vCenter=true&width=600&lines=%22Hear%E3%85%A4that%E3%85%A4clock%3F%22;%22It%E3%85%A4counts%E3%85%A4time.%22" />
-</p>
-
 <div align="center">
 <details>
 <summary>${\color{#BCBCAB}\text{important}}$</summary>
@@ -51,7 +47,7 @@ ${\color{#BCBCAB}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#9E
 </p>
 
 <p align="center">
-  <img src="https://github.com/lezusirl/lezusirl/blob/54b51a9d08640c28c86c9deede31e953ba1d6482/banner.png"width=320/>
+  <img src="https://github.com/lezusirl/lezusirl/blob/ce5fc171963416889e3840277b4697ccc63ebf9d/banner%20(1).png"width=320/>
     </p>
     
  <p align="center">
