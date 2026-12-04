@@ -2,7 +2,7 @@
 <a href="https://hits.sh/github.com/lezusirl/"><img alt="Hits" src="https://hits.sh/github.com/lezusirl.svg?style=for-the-badge&label=(%20%EA%88%8D%E2%97%A1%EA%88%8D)&color=9E9E8A&labelColor=000000"/></a>
 </p>
 <p align="center">
-${\color{#9E9E8A}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
+${\color{#9E9E8A}\text{colour⠀our}}$⠀<a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">🎄</a>
 </p>
 
 <p align="center">
