@@ -51,5 +51,5 @@ ${\color{#D4D4D4}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#A8
     </p>
     
  <p align="center">
-<img src="https://pbs.twimg.com/media/G-Th4qgbAAAQv9r?format=jpg&name=medium"width=300> <br> Lezus⠀lesbian⠀theory⠀CONFIRMED⠀(wip)
+${\color{#D4D4D4}\text{(we⠀only⠀use⠀this⠀account⠀when⠀our⠀lezusia⠀alter⠀is⠀fronting⠀-⠀co-host)}}$ <br> ${\color{#A8A8A8}\text{lezusia⠀(we)⠀speak⠀in⠀third⠀person⠀most⠀of⠀the⠀time}}$
 </p>
