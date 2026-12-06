@@ -51,5 +51,5 @@ ${\color{#D4D4D4}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#A8
     </p>
     
  <p align="center">
-${\color{#D4D4D4}\text{quick⠀heads⠀up:}}$ <br> ${\color{#A8A8A8}\text{lezusia⠀speaks⠀in⠀third⠀person⠀most⠀of⠀the⠀time}}$
+${\color{#D4D4D4}\text{they/them⠀terms⠀ONLY}}$ <br> ${\color{#A8A8A8}\text{lezusia⠀speaks⠀in⠀third⠀person⠀most⠀of⠀the⠀time}}$
 </p>
