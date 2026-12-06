@@ -18,12 +18,7 @@ ${\color{#EBEBEB}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's
 </div>
 
 <p align="center">
-<img src="https://github.com/lezusirl/lezusirl/blob/6d33693fd7e1d65729d14ea2cc85a8742c9f0c66/image%20(7).png"width="360"/>
-</p>
-<p align="center">
-<sub>
-${\color{#FFFFFF}\text{ic:⠀our⠀rblx⠀avatar⠀(♡ˊ͈ ꒳ ˋ͈)}}$
-</sub>
+<img src="https://github.com/lezusirl/lezusirl/blob/6d33693fd7e1d65729d14ea2cc85a8742c9f0c66/image%20(7).png"width="360"/> <br> <sub> ${\color{#FFFFFF}\text{ic:⠀our⠀rblx⠀avatar⠀(♡ˊ͈ ꒳ ˋ͈)}}$ </sub>
 </p>
 
 <p align="center">
@@ -36,13 +31,13 @@ ${\color{#D4D4D4}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#A8
 
 <p align="center">
   <a href="https://evawuffz.straw.page/">
-    <img src="https://github.com/lezusirl/lezusirl/blob/8ee4a1ffbe4f268f58cd75626c2ba59d8ea5500a/Untitled64_20261204201358.webp" width="109"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/8ee4a1ffbe4f268f58cd75626c2ba59d8ea5500a/Untitled64_20261204201358.webp" width="92"/>
   </a>⠀⠀ 
 <a href="https://kittydummy.atabook.org/">
-    <img src="https://github.com/lezusirl/lezusirl/blob/d58c8f41f48f2d9fb3384b44a7b985f3f54ebe7c/Untitled64_20261204201636.webp" width="109"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/d58c8f41f48f2d9fb3384b44a7b985f3f54ebe7c/Untitled64_20261204201636.webp" width="92"/>
   </a>ㅤㅤ
   <a href="https://rentry.co/evawuffz">
-    <img src="https://github.com/lezusirl/lezusirl/blob/8c3d6b8218ce0fb09b9b1c164e9739dc19338cd3/Untitled64_20261204201359.webp" width="100"/>
+    <img src="https://github.com/lezusirl/lezusirl/blob/8c3d6b8218ce0fb09b9b1c164e9739dc19338cd3/Untitled64_20261204201359.webp" width="90"/>
   </a>
 </p>
 
@@ -51,5 +46,5 @@ ${\color{#D4D4D4}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#A8
     </p>
     
  <p align="center">
-${\color{#D4D4D4}\text{they/them⠀terms⠀ONLY}}$ <br> ${\color{#A8A8A8}\text{lezusia⠀speaks⠀in⠀third⠀person⠀most⠀of⠀the⠀time}}$
+${\color{#D4D4D4}\text{this⠀is⠀a⠀wip⠀lol}}$ <br> ${\color{#A8A8A8}\text{byi⠀lezusia⠀speaks⠀in⠀third⠀person⠀most⠀of⠀the⠀time}}$
 </p>
