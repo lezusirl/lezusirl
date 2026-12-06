@@ -18,7 +18,7 @@ ${\color{#EBEBEB}\text{we⠀are⠀a⠀Lezus⠀fictionkin⠀and⠀although⠀he's
 </div>
 
 <p align="center">
-<img src="https://github.com/lezusirl/lezusirl/blob/6d33693fd7e1d65729d14ea2cc85a8742c9f0c66/image%20(7).png"width="360"/> <br> <sub> {\color{#FFFFFF}\text{ic:⠀our⠀rblx⠀avatar⠀(♡ˊ͈ ꒳ ˋ͈)}}$ </sub>
+<img src="https://github.com/lezusirl/lezusirl/blob/6d33693fd7e1d65729d14ea2cc85a8742c9f0c66/image%20(7).png"width="360"/> <br> <sub> ${\color{#FFFFFF}\text{ic:⠀our⠀rblx⠀avatar⠀(♡ˊ͈ ꒳ ˋ͈)}}$ </sub>
 </p>
 
 <p align="center">
