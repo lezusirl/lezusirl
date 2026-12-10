@@ -7,7 +7,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 ⠀
 ⠀
 ⠀
-<img align='right' width=400 src="https://github.com/lezusirl/lezusirl/blob/783ba248039b9e653dab0ea53880886d113e1650/Untitled70_20261210001545-cropped%20(1).png">
+<img align='right' width=370 src="https://github.com/lezusirl/lezusirl/blob/783ba248039b9e653dab0ea53880886d113e1650/Untitled70_20261210001545-cropped%20(1).png">
 
 <p align="center">
 ⠀
