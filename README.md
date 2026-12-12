@@ -40,7 +40,7 @@ ${\color{#898A6A}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#5D
 </p>
 
 <p align="center">
-<img src="https://github.com/lezusirl/lezusirl/blob/34adbe5a75d02ffa6a8d6a26642ca8567f89f758/Untitled73_20261210001811.webp"width=290> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
+<img src="https://github.com/lezusirl/lezusirl/blob/34adbe5a75d02ffa6a8d6a26642ca8567f89f758/Untitled73_20261210001811.webp"width=280> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
 </p>
 
 <p align="center">
