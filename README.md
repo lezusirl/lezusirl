@@ -15,7 +15,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=23&height=30&pause=20&color=F9EBC8&center=true&vCenter=true&width=290&lines=%22Vengeance.%22;%22Vengeance+is+what+I+need.%22" />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=23&height=30&pause=20&color=FFFFFF&center=true&vCenter=true&width=290&lines=%22Vengeance.%22;%22Vengeance+is+what+I+need.%22" />
 </p>
 
 <p align="center">
